@@ -3,109 +3,923 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>أتيلير إيلا - Atelier Ella</title>
-    <!-- أيقونة الموقع -->
+    <title>أتيلير إيلا - Atelier Ella | فساتين زفاف ملكية فاخرة</title>
+    
+    <!-- Meta SEO & Social Sharing -->
+    <meta name="description" content="أتيلير إيلا - Atelier Ella: الوجهة الأولى لأفخم فساتين الزفاف الملكية المستوردة من تركia والسعودية. إطلالات ساحرة تليق بأميرة يومك الكبير مع بروفات VIP خاصة.">
+    <meta name="keywords" content="أتيلير إيلا, Atelier Ella, فساتين زفاف, فساتين عرائس, فساتين تركية, فساتين سعودية, هوت كوتور, بروفة عروس, فساتين خطوبة, فساتين ملكية">
+    <meta property="og:title" content="أتيلير إيلا - Atelier Ella | فساتين زفاف فاخرة تليق بالأميرات">
+    <meta property="og:description" content="استكشفي أحدث تشكيلات فساتين الزفاف الملكية والتركية والسعودية الحصرية. احجزي بروفة VIP خاصة الآن.">
+    <meta property="og:image" content="assets/images/hero_bride.jpg">
+    <meta property="og:type" content="website">
+    
+    <!-- الأيقونة المفضلة -->
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/styles.min.css">
+    
+    <!-- خطوط جوجل العربية واللاتينية الفاخرة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=El+Messiri:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+    
+    <!-- مكتبة Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- ملف التنسيقات الرئيسي -->
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-    <!-- زر تبديل الثيم -->
-    <div class="theme-toggle" id="themeToggle">
-        <i class="fas fa-moon"></i>
+
+    <!-- خلفية الإضاءة الناعمة والزخارف -->
+    <div class="ambient-glow ambient-top-right"></div>
+    <div class="ambient-glow ambient-bottom-left"></div>
+
+    <!-- شريط الإعلان الملكي العلوي -->
+    <div class="top-announcement-bar">
+        <div class="announcement-content">
+            <span>✨ أهلاً بكِ في عالم الفخامة الملكية • كولكشن فساتين زفاف 2025 - 2026 الحصري متوفر الآن في الأتيلير ✨</span>
+        </div>
     </div>
 
-    <div class="container fade-in">
-        <!-- الجانب الأيسر: الصورة والهوية البصرية -->
-        <div class="image-side slide-in-left">
-            <img src="assets/logo.png" 
-                 alt="أتيلير إيلا" class="hero-image">
-            <div class="image-content">
-                <div class="logo-container">
-                    <div class="logo-large">
-                        <img src="assets/logo.png" 
-                             alt="شعار أتيلير إيلا">
-                    </div>
+    <!-- شريط التنقل العلوي الفاخر (Sticky Glass Navbar) -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- الشعار والهوية -->
+            <a href="#hero" class="brand-link">
+                <img src="assets/logo.png" alt="شعار أتيلير إيلا" class="nav-logo">
+                <div class="brand-text">
+                    <span class="brand-title">ATELIER ELLA</span>
+                    <span class="brand-subtitle">أتيلير إيلا للأزياء الفاخرة</span>
                 </div>
-                <h1 class="brand-main">ATELIER ELLA</h1>
-                <p class="brand-sub">أتيلير إيلا</p>
-                <div class="brand-tagline">
-                    فساتين زفاف فاخرة من تركيا والسعودية. إطلالات تليق بالأميرات
-                </div>
+            </a>
+
+            <!-- روابط القائمة الرئيسية -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-item active">الرئيسية</a>
+                <a href="#collections" class="nav-item">التشكيلات الملكية</a>
+                <a href="#features" class="nav-item">لماذا إيلا؟</a>
+                <a href="#journey" class="nav-item">رحلة العروس</a>
+                <a href="#booking" class="nav-item">حجز بروفة VIP</a>
+                <a href="#reviews" class="nav-item">آراء العرائس</a>
+                <a href="#contact" class="nav-item">التواصل</a>
+            </nav>
+
+            <!-- أدوات التحكم والأزرار -->
+            <div class="nav-actions">
+                <!-- زر تبديل الثيم -->
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل الثيم">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <!-- زر حجز بروفة فوري -->
+                <a href="#booking" class="btn btn-gold nav-cta-btn">
+                    <i class="fas fa-crown"></i>
+                    <span>احجزي بروفة VIP</span>
+                </a>
+
+                <!-- زر القائمة للهواتف -->
+                <button class="mobile-toggle-btn" id="mobileToggle" aria-label="فتح القائمة">
+                    <i class="fas fa-bars"></i>
+                </button>
             </div>
         </div>
+    </header>
 
-        <!-- الجانب الأيمن: المحتوى والتفاعل -->
-        <div class="content-side slide-in-right">
-            <div class="welcome-section">
-                <h2 class="welcome-title">مرحباً بكم في أتيلير إيلا</h2>
-                <p class="description">
-                    نحن أتيليه متخصص في فساتين الزفاف الفاخرة الواردة من تركيا والسعودية. 
-                    نسعى لجعل كل عروس مميزة في إطلالتها ونحرص على راحتكن وتوفير كل ما تحتاجونه.
+    <!-- 1. قسم الواجهة الملكية (Hero Section) -->
+    <section class="hero-section" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-sparkles"></i>
+                    <span>كولكشن فساتين الزفاف الحصري 2025 - 2026</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    إطلالتكِ الملكية تبدأ هنا..
+                    <span class="gold-gradient-text">فساتين زفاف ساحرة</span>
+                    تليق بأميرة يومكِ الأجمل
+                </h1>
+                
+                <p class="hero-description">
+                    في <strong>أتيلير إيلا</strong>، ننتقي لكِ نخبة فساتين الزفاف الفاخرة من كبرى دور الأزياء في <strong>تركيا والمملكة العربية السعودية</strong>. تطريز يدوي ساحر، خامات كوتور أصلية، وبروفات ملكية خاصة تضمن أن تبهري الجميع في ليلة العمر.
                 </p>
-                <span class="highlight">
-                    💫 إذا كنتِ تبحثين عن الأناقة والرقي والتميز، كوني مع إيلا
-                </span>
+
+                <div class="hero-ctas">
+                    <a href="#collections" class="btn btn-gold btn-large">
+                        <i class="fas fa-gem"></i>
+                        <span>استكشفي المجموعات</span>
+                    </a>
+                    
+                    <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%88%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%A8%D8%B1%D9%88%D9%81%D8%A9%20VIP%20%D9%84%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D8%B2%D9%81%D8%A7%D9%81" 
+                       class="btn btn-outline btn-large whatsapp-direct-btn" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>حجز بروفة سريعة عبر واتساب</span>
+                    </a>
+                </div>
+
+                <!-- إحصائيات الثقة السريعة -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">خامات تركية وسعودية أصلية</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">+500</span>
+                        <span class="stat-label">عروس تألقت معنا</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">VIP</span>
+                        <span class="stat-label">أجنحة قياس خاصة ومغلقة</span>
+                    </div>
+                </div>
             </div>
 
-            <div class="social-links">
-                    <!-- 61566892313372 -->
-                <a href="https://www.facebook.com/profile.php?id=61579966656676" 
-                   class="social-btn facebook" 
-                   target="_blank" 
-                   rel="noopener noreferrer">
-                    <i class="fab fa-facebook-f"></i>
-                    تابعنا على فيسبوك
-                </a>
-                
-                <a href="https://www.instagram.com/ayah86123/" 
-                   class="social-btn instagram" 
-                   target="_blank" 
-                   rel="noopener noreferrer">
-                    <i class="fab fa-instagram"></i>
-                    تابعنا على إنستقرام
-                </a>
+            <!-- الجانب البصري للواجهة (Hero Visual) -->
+            <div class="hero-visual">
+                <div class="hero-image-frame">
+                    <div class="frame-glow"></div>
+                    <img src="assets/images/hero_bride.jpg" alt="عروس متألقة بفستان برنسيس جليتر الإمبراطوري من تصاميم أتيلير إيلا الحصرية" class="hero-main-img">
+                    
+                    <!-- بطاقة عائمة فخمة فوق الصورة -->
+                    <div class="floating-badge badge-top">
+                        <div class="badge-icon"><i class="fas fa-crown"></i></div>
+                        <div class="badge-text">
+                            <strong>تصميم حصري من الأتيلير</strong>
+                            <span>من أحدث معروضات كولكشن إيلا الملكي</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-badge badge-bottom">
+                        <div class="badge-icon"><i class="fas fa-sparkles"></i></div>
+                        <div class="badge-text">
+                            <strong>ضمان دقة المقاس 100%</strong>
+                            <span>تعديل احترافي بأيدي خبيرات تفصيل</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. شريط مميزات الثقة والضمانات (Trust Badges Bar) -->
+    <section class="trust-bar-section">
+        <div class="section-container">
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="trust-icon-box">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="trust-title">تصاميم حصرية وفاخرة</h3>
+                    <p class="trust-desc">فساتين منتقاة من أشهر بيوت الأزياء التركية والسعودية لتكوني الوحيدة في ليلتكِ.</p>
+                </div>
+
+                <div class="trust-card">
+                    <div class="trust-icon-box">
+                        <i class="fas fa-scissors"></i>
+                    </div>
+                    <h3 class="trust-title">تعديل وقياسات دقيقة</h3>
+                    <p class="trust-desc">طاقم خبيرات تفصيل وتطريز لضبط الفستان على مقاسكِ بالمليمتر بكل دقة وأناقة.</p>
+                </div>
+
+                <div class="trust-card">
+                    <div class="trust-icon-box">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3 class="trust-title">جلسة بروفة VIP خاصة</h3>
+                    <p class="trust-desc">جناح بروفة مستقل يمنحكِ الراحة التامة والخصوصية برفقة عائلتكِ ومستشارتكِ.</p>
+                </div>
+
+                <div class="trust-card">
+                    <div class="trust-icon-box">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3 class="trust-title">شحن وتجهيز ملكي</h3>
+                    <p class="trust-desc">تجهيز وتعقيم الفستان الملكي وكيّه بأحدث التقنيات مع خدمة الشحن لكافة المناطق.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. معرض كولكشن الفساتين التفاعلي (Interactive Collections Lookbook) -->
+    <section class="collections-section" id="collections">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <div class="sub-badge">تشكيلة لا مثيل لها</div>
+                <h2 class="section-title">معرض الفخامة الملكية <span class="gold-gradient-text">2025 - 2026</span></h2>
+                <p class="section-subtitle">
+                    تصفحي روائع فساتين الزفاف والسهرة، واختاري الفستان الذي يحاكي ذوقكِ الراقي ويخلّد أجمل لحظات عمركِ
+                </p>
             </div>
 
-            <div class="contact-info">
-                <h3 class="contact-title">
-                    <i class="fas fa-headset"></i>
-                    معلومات التواصل
-                </h3>
-                
-                <div class="phone-number-container">
-                    <div class="contact-label">رقم الهاتف:</div>
-                    <span class="phone-number">+967 784-888-995</span>
-                    <div class="contact-buttons">
-                        <!-- زر الاتصال الهاتفي -->
-                        <a href="tel:+967784888995" class="contact-btn phone-btn" title="اتصال هاتفي">
-                            <i class="fas fa-phone"></i>
-                        </a>
-                        
-                        <!-- زر الواتساب -->
-                        <a href="https://wa.me/967784888995" 
-                           class="contact-btn whatsapp-btn" 
-                           target="_blank" 
-                           rel="noopener noreferrer"
-                           title="مراسلة على الواتساب">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
+            <!-- أزرار فلاتر المعرض -->
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-border-all"></i> جميع الموديلات الحصرية
+                </button>
+                <button class="filter-btn" data-filter="royal">
+                    <i class="fas fa-crown"></i> فساتين زفاف ملكية
+                </button>
+                <button class="filter-btn" data-filter="couture">
+                    <i class="fas fa-wand-magic-sparkles"></i> هوت كوتور وتطريز
+                </button>
+                <button class="filter-btn" data-filter="in-store">
+                    <i class="fas fa-store"></i> معروضات الأتيلير الحية
+                </button>
+                <button class="filter-btn" data-filter="accessories">
+                    <i class="fas fa-gem"></i> مجوهرات وإكسسوارات
+                </button>
+            </div>
+
+            <!-- شبكة بطاقات الفساتين -->
+            <div class="dresses-grid">
+
+                <!-- قطعة 1: فستان برنسيس جليتر الإمبراطوري -->
+                <div class="dress-card" data-category="royal couture" data-id="1">
+                    <div class="dress-img-wrapper">
+                        <span class="dress-tag">الأكثر طلباً 👑</span>
+                        <img src="assets/images/model_imperial_glitter.jpg" alt="فستان برنسيس جليتر الإمبراطوري" loading="lazy">
+                        <div class="dress-overlay">
+                            <button class="overlay-btn view-details-btn" data-dress="1">
+                                <i class="fas fa-eye"></i> معاينة التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                    <div class="dress-info">
+                        <span class="dress-origin">كولكشن إيلا الملكي الحصري</span>
+                        <h3 class="dress-name">فستان برنسيس جليتر الإمبراطوري (Imperial Princess)</h3>
+                        <p class="dress-brief">قصّة أميرات فسيحة مشغولة بالتول الجليتر الإيطالي اللامع مع كورسيه نحت القوام وطرحة ملكية متناغمة منثورة بالكريستال.</p>
+                        <div class="dress-card-footer">
+                            <button class="btn btn-sm btn-outline view-details-btn" data-dress="1">
+                                <i class="fas fa-circle-info"></i> التفاصيل
+                            </button>
+                            <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%F3%D8%AA%D8%A7%D9%86%20%D8%A8%D8%B1%D9%86%D8%B3%D9%8A%D8%B3%20%D8%AC%D9%84%D9%8A%D8%AA%D8%B1%20%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%20(Imperial%20Glitter%20Princess)%20%D9%88%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%A8%D8%B1%D9%88%D9%81%D8%A9" 
+                               class="btn btn-sm btn-gold" 
+                               target="_blank">
+                                <i class="fab fa-whatsapp"></i> استفسار وحجز
+                            </a>
+                        </div>
                     </div>
                 </div>
 
-                <div class="contact-item">
-                    <i class="fas fa-clock"></i>
-                    <span class="working-hours">ساعات العمل: 9 صباحاً - 8 مساءً</span>
+                <!-- قطعة 2: فستان لوميير الزهري الملكي -->
+                <div class="dress-card" data-category="royal couture" data-id="2">
+                    <div class="dress-img-wrapper">
+                        <span class="dress-tag">هوت كوتور فاخر ✨</span>
+                        <img src="assets/images/model_lumiere_flora.jpg" alt="فستان لوميير الزهري الملكي" loading="lazy">
+                        <div class="dress-overlay">
+                            <button class="overlay-btn view-details-btn" data-dress="2">
+                                <i class="fas fa-eye"></i> معاينة التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                    <div class="dress-info">
+                        <span class="dress-origin">كولكشن زفاف الهوت كوتور</span>
+                        <h3 class="dress-name">فستان لوميير الزهري الملكي (Lumière Royal Flora)</h3>
+                        <p class="dress-brief">فستان ملوكي بياقة سويت هارت راقية وتطريزات أزهار مجسمة 3D تنسدل بنعومة على تنورة التول الملكية مع تاج كريستالي فخم.</p>
+                        <div class="dress-card-footer">
+                            <button class="btn btn-sm btn-outline view-details-btn" data-dress="2">
+                                <i class="fas fa-circle-info"></i> التفاصيل
+                            </button>
+                            <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%84%D9%88%D9%85%D9%8A%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D9%8A%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%20(Lumiere%20Royal%20Flora)%20%D9%88%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%A8%D8%B1%D9%88%D9%81%D8%A9" 
+                               class="btn btn-sm btn-gold" 
+                               target="_blank">
+                                <i class="fab fa-whatsapp"></i> استفسار وحجز
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- قطعة 3: فستان درابيه الكريستال العاجي -->
+                <div class="dress-card" data-category="royal" data-id="3">
+                    <div class="dress-img-wrapper">
+                        <span class="dress-tag">فخامة ملكية نادرة 💎</span>
+                        <img src="assets/images/model_ivory_swags.jpg" alt="فستان درابيه الكريستال العاجي" loading="lazy">
+                        <div class="dress-overlay">
+                            <button class="overlay-btn view-details-btn" data-dress="3">
+                                <i class="fas fa-eye"></i> معاينة التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                    <div class="dress-info">
+                        <span class="dress-origin">كولكشن الفخامة الأرستقراطية</span>
+                        <h3 class="dress-name">فستان درابيه الكريستال العاجي (Ivory Crystal Cascade)</h3>
+                        <p class="dress-brief">تحفة كوتور نادرة من الساتان الحريري بلون العاج والشمبانيا، مزين بأقواس سلاسل الكريستال السواروفسكي واللؤلؤ المتدلي.</p>
+                        <div class="dress-card-footer">
+                            <button class="btn btn-sm btn-outline view-details-btn" data-dress="3">
+                                <i class="fas fa-circle-info"></i> التفاصيل
+                            </button>
+                            <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D8%AF%D8%B1%D8%A7%D8%A8%D9%8A%D9%87%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AC%D9%8A%20(Ivory%20Crystal%20Cascade)%20%D9%88%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%A8%D8%B1%D9%88%D9%81%D8%A9" 
+                               class="btn btn-sm btn-gold" 
+                               target="_blank">
+                                <i class="fab fa-whatsapp"></i> استفسار وحجز
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- قطعة 4: فستان سيلفر بلوسوم -->
+                <div class="dress-card" data-category="royal couture" data-id="4">
+                    <div class="dress-img-wrapper">
+                        <span class="dress-tag">تصميم عصري ساحر 🌸</span>
+                        <img src="assets/images/model_silver_blossom.jpg" alt="فستان سيلفر بلوسوم بال غاون" loading="lazy">
+                        <div class="dress-overlay">
+                            <button class="overlay-btn view-details-btn" data-dress="4">
+                                <i class="fas fa-eye"></i> معاينة التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                    <div class="dress-info">
+                        <span class="dress-origin">كولكشن إيلا العصري</span>
+                        <h3 class="dress-name">فستان سيلفر بلوسوم (Silver Blossom Ballgown)</h3>
+                        <p class="dress-brief">تصميم بياقة مربعة ناعمة (Square Neckline) مطرز بحبيبات اللؤلؤ وبتلات الورود المجسمة مع ذرات الشيمر البراقة الاستثنائية.</p>
+                        <div class="dress-card-footer">
+                            <button class="btn btn-sm btn-outline view-details-btn" data-dress="4">
+                                <i class="fas fa-circle-info"></i> التفاصيل
+                            </button>
+                            <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D8%B3%D9%8A%D9%84%D9%81%D8%B1%20%D8%A8%D9%84%D9%88%D8%B3%D9%88%D9%85%20(Silver%20Blossom)%20%D9%88%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%A8%D8%B1%D9%88%D9%81%D8%A9" 
+                               class="btn btn-sm btn-gold" 
+                               target="_blank">
+                                <i class="fab fa-whatsapp"></i> استفسار وحجز
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- قطعة 5: فستان كوتور بالاس هيريتيج -->
+                <div class="dress-card" data-category="in-store royal" data-id="5">
+                    <div class="dress-img-wrapper">
+                        <span class="dress-tag">معروضات الأتيلير 🏛️</span>
+                        <img src="assets/images/model_palace_couture.jpg" alt="فستان كوتور بالاس هيريتيج ومروحة الريش الملكية" loading="lazy">
+                        <div class="dress-overlay">
+                            <button class="overlay-btn view-details-btn" data-dress="5">
+                                <i class="fas fa-eye"></i> معاينة التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                    <div class="dress-info">
+                        <span class="dress-origin">صالة العرض الحصرية</span>
+                        <h3 class="dress-name">فستان كوتور بالاس هيريتيج (Couture Palace Heritage)</h3>
+                        <p class="dress-brief">فستان ملكي بأكمام دانتيل قصيرة وتطريزات فاخرة ممتدة، مع مروحة العروس الكوتور المطعمة بريش النعام واللؤلؤ الملكي.</p>
+                        <div class="dress-card-footer">
+                            <button class="btn btn-sm btn-outline view-details-btn" data-dress="5">
+                                <i class="fas fa-circle-info"></i> التفاصيل
+                            </button>
+                            <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D9%83%D9%88%D8%AA%D9%88%D8%B1%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%20%D9%87%D9%8A%D8%B1%D9%8A%D8%AA%D9%8A%D8%AC%20(Couture%20Palace%20Heritage)%20%D9%88%D9%85%D8%B1%D9%88%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%B4" 
+                               class="btn btn-sm btn-gold" 
+                               target="_blank">
+                                <i class="fab fa-whatsapp"></i> استفسار وحجز
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- قطعة 6: كورسيه وفستان أوركيد كوتور الملكي -->
+                <div class="dress-card" data-category="in-store couture" data-id="6">
+                    <div class="dress-img-wrapper">
+                        <span class="dress-tag">تفصيل يدوي متقن ✂️</span>
+                        <img src="assets/images/model_orchid_couture.jpg" alt="كورسيه وفستان أوركيد كوتور الملكي" loading="lazy">
+                        <div class="dress-overlay">
+                            <button class="overlay-btn view-details-btn" data-dress="6">
+                                <i class="fas fa-eye"></i> معاينة التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                    <div class="dress-info">
+                        <span class="dress-origin">حرفية الأتيلير اليدوية</span>
+                        <h3 class="dress-name">كورسيه أوركيد كوتور الملكي (Orchid Haute Couture)</h3>
+                        <p class="dress-brief">كورسيه كوتور منحوت بتطريزات زهرية غائرة وبارزة 3D ولؤلؤ نقي وكريستال، متوفر داخل الصالة للبروفة وتعديل المقاس فورياً.</p>
+                        <div class="dress-card-footer">
+                            <button class="btn btn-sm btn-outline view-details-btn" data-dress="6">
+                                <i class="fas fa-circle-info"></i> التفاصيل
+                            </button>
+                            <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%D9%8A%D9%87%20%D9%88%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D9%88%D8%B1%D9%83%D9%8A%D8%AF%20%D9%83%D9%88%D8%AA%D9%88%D8%B1%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%20(Orchid%20Haute%20Couture)%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%B1%D9%88%D9%81%D8%A9" 
+                               class="btn btn-sm btn-gold" 
+                               target="_blank">
+                                <i class="fab fa-whatsapp"></i> استفسار وحجز
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- قطعة 7: عقد شلال الألماس الملكي للعروس -->
+                <div class="dress-card" data-category="accessories in-store" data-id="7">
+                    <div class="dress-img-wrapper">
+                        <span class="dress-tag">مجوهرات العروس الفاخرة 💎</span>
+                        <img src="assets/images/model_diamond_necklace.jpg" alt="طقم عقد شلال الألماس والزركون الملكي" loading="lazy">
+                        <div class="dress-overlay">
+                            <button class="overlay-btn view-details-btn" data-dress="7">
+                                <i class="fas fa-eye"></i> معاينة التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                    <div class="dress-info">
+                        <span class="dress-origin">مجوهرات وإكسسوارات زفاف VIP</span>
+                        <h3 class="dress-name">عقد شلال الألماس الملكي (Royal Diamond Waterfall Choker)</h3>
+                        <p class="dress-brief">عقد زفاف فاخر مرصع بأحجار الزركون السويسري الماسي عالي البريق، مصمم بنظام الشلال المتدلي ليعانق العنق بفخامة ملوكية تضاهي الألماس العالمي.</p>
+                        <div class="dress-card-footer">
+                            <button class="btn btn-sm btn-outline view-details-btn" data-dress="7">
+                                <i class="fas fa-circle-info"></i> التفاصيل
+                            </button>
+                            <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B7%D9%82%D9%85%20%D8%B9%D9%82%D8%AF%20%D8%B4%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%20(Royal%20Diamond%20Waterfall)%20%D9%88%D8%AA%D9%86%D8%B3%D9%8A%D9%82%D9%87%20%D9%85%D8%B9%20%D9%81%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D9%81%D8%A7%D9%81" 
+                               class="btn btn-sm btn-gold" 
+                               target="_blank">
+                                <i class="fab fa-whatsapp"></i> استفسار وحجز
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- زر مشاهدة المزيد عبر واتساب -->
+            <div class="text-center mt-50">
+                <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D8%AA%D8%A7%D9%84%D9%88%D8%AC%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%20%D9%84%D9%81%D8%B3%D8%A7%D8%AA%D9%8A%D9%86%20%D8%A7%D9%84%D8%B2%D9%81%D8%A7%D9%81%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9" 
+                   class="btn btn-gold btn-large" 
+                   target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>طلب الكتالوج الكامل والأسعار عبر واتساب</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. قسم لماذا أتيلير إيلا؟ (Why Choose Atelier Ella) -->
+    <section class="features-section" id="features">
+        <div class="section-container">
+            <div class="features-grid">
+                <!-- الجانب النصي والمميزات -->
+                <div class="features-content">
+                    <div class="sub-badge">تميزي باختياركِ</div>
+                    <h2 class="section-title">لماذا تفضل العرائس <br><span class="gold-gradient-text">أتيلير إيلا؟</span></h2>
+                    <p class="section-subtitle">
+                        ليلة الزفاف ليلة لا تتكرر، وتفاصيل فستانك هي بصمتكِ الخالدة في ذاكرة الجميع. نحرص في أتيلير إيلا على تقديم تجربة استثنائية تفوق توقعاتك.
+                    </p>
+
+                    <div class="feature-items">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                            <div class="feature-text">
+                                <h4>أقمشة وتطريزات أصلية 100%</h4>
+                                <p>نستورد الفساتين مباشرة من أشهر دور الأزياء التركية والسعودية بأعلى معايير الجودة والأقمشة الحريرية الفاخرة.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-ruler-combined"></i></div>
+                            <div class="feature-text">
+                                <h4>خياطة وتعديل قياسات بمعايير الهوت كوتور</h4>
+                                <p>نضمن ملاءمة الفستان لمقاسات قوامك بدقة متناهية، مع إمكانية تعديل أي تفصيل ترغبين به في الأكمام أو الصدر أو الذيل.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                            <div class="feature-text">
+                                <h4>استشارة مظهر العروس المجانية</h4>
+                                <p>فريق من الخبيرات لمساعدتكِ في اختيار قصة الفستان المناسبة لشكل جسمك، وتسريحة الشعر، ونوع الطرحة والإكسسوارات.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+                            <div class="feature-text">
+                                <h4>ضمان الراحة والثبات طوال الحفل</h4>
+                                <p>هياكل كورسيه داخلية داعمة وخفيفة الوزن تمنحكِ قواماً رشيقاً وتحكماً مريحاً بالحركة دون أي انزعاج أو إجهاد.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الجانب البصري لصالة البروفة VIP -->
+                <div class="features-visual">
+                    <div class="suite-card">
+                        <img src="assets/images/vip_fitting_suite.jpg" alt="جناح البروفة الملكي في أتيلير إيلا" class="suite-img">
+                        <div class="suite-glass-caption">
+                            <div class="suite-badge">تجربة VIP</div>
+                            <h3>جناح البروفة الملكي الخاص</h3>
+                            <p>مكانكِ الهادئ والفاخر لتجربة فستان أحلامكِ بكل خصوصية وراحة مع من تحبين.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. رحلة العروس في أتيلير إيلا (The Bride Journey) -->
+    <section class="journey-section" id="journey">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <div class="sub-badge">بكل سلاسة واهتمام</div>
+                <h2 class="section-title">رحلة عروس إيلا <span class="gold-gradient-text">خطوة بخطوة</span></h2>
+                <p class="section-subtitle">من أول رسالة استفسار حتى تسليم فستان أحلامكِ في أبهى حُلّة ليوم زفافكِ</p>
+            </div>
+
+            <div class="journey-steps">
+                <!-- خطوة 1 -->
+                <div class="journey-step-card">
+                    <div class="step-num">01</div>
+                    <div class="step-icon"><i class="fas fa-calendar-check"></i></div>
+                    <h3 class="step-title">حجز موعد بروفة VIP</h3>
+                    <p class="step-desc">تتواصلي معنا عبر الموقع أو الواتساب لحجز موعد جلسة خاصة تناسب جدولك في جناح البروفة.</p>
+                </div>
+
+                <!-- خطوة 2 -->
+                <div class="journey-step-card">
+                    <div class="step-num">02</div>
+                    <div class="step-icon"><i class="fas fa-wand-magic"></i></div>
+                    <h3 class="step-title">تجربة الفساتين والاستشارة</h3>
+                    <p class="step-desc">تجرّبين خياراتكِ المفضلة مع استشارة خبيرة المظهر لتحديد الفستان المثالي المتوافق مع ذوقكِ وشخصيتكِ.</p>
+                </div>
+
+                <!-- خطوة 3 -->
+                <div class="journey-step-card">
+                    <div class="step-num">03</div>
+                    <div class="step-icon"><i class="fas fa-scissors"></i></div>
+                    <h3 class="step-title">القياس والتعديلات الدقيقة</h3>
+                    <p class="step-desc">نأخذ قياساتكِ بدقة وننفذ أي تعديلات مطلوبة في التفصيل أو الإضافات حتى يصبح الفستان مفصلاً عليكِ خصيصاً.</p>
+                </div>
+
+                <!-- خطوة 4 -->
+                <div class="journey-step-card">
+                    <div class="step-num">04</div>
+                    <div class="step-icon"><i class="fas fa-crown"></i></div>
+                    <h3 class="step-title">التسليم الملكي النهائي</h3>
+                    <p class="step-desc">يُسلّم الفستان معقم ومكوي بأرقى حافظات الفساتين الملكية، مع الطرحة والتاج، لتتألقي كأجمل عروس.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. نموذج حجز بروفة VIP الذكي عبر واتساب (Smart Booking Section) -->
+    <section class="booking-section" id="booking">
+        <div class="section-container">
+            <div class="booking-card">
+                <div class="booking-header text-center">
+                    <span class="booking-badge"><i class="fas fa-crown"></i> حجز موعد فوري</span>
+                    <h2 class="booking-title">احجزي بروفة فستان أحلامكِ الآن</h2>
+                    <p class="booking-subtitle">اختاري تفاصيل طلبكِ وسنقوم بتجهيز رسالة حجزكِ فوراً عبر الواتساب لتأكيد الموعد بأسرع وقت</p>
+                </div>
+
+                <form id="vipBookingForm" class="booking-form">
+                    <div class="form-grid">
+                        <!-- الاسم -->
+                        <div class="form-group">
+                            <label for="brideName"><i class="fas fa-user"></i> اسم العروس الكريمة</label>
+                            <input type="text" id="brideName" placeholder="مثال: سارة أحمد" required>
+                        </div>
+
+                        <!-- رقم الجوال -->
+                        <div class="form-group">
+                            <label for="bridePhone"><i class="fas fa-phone"></i> رقم الهاتف / الواتساب</label>
+                            <input type="tel" id="bridePhone" placeholder="مثال: 784888995" dir="ltr" required>
+                        </div>
+
+                        <!-- التاريخ التقريبي للزفاف -->
+                        <div class="form-group">
+                            <label for="weddingDate"><i class="fas fa-calendar-alt"></i> التاريخ التقريبي للزفاف أو الخطوبة</label>
+                            <input type="date" id="weddingDate" required>
+                        </div>
+
+                        <!-- نوع الفستان المفضل -->
+                        <div class="form-group">
+                            <label for="dressPreference"><i class="fas fa-vest-patches"></i> نوع الفستان المفضل</label>
+                            <select id="dressPreference" required>
+                                <option value="فستان زفاف ملكي تركي (Ballgown)">فستان زفاف ملكي تركي (منفوش Ballgown)</option>
+                                <option value="فستان زفاف سعودي راقي (كيب / محتشم)">فستان زفاف سعودي راقي (كيب / محتشم)</option>
+                                <option value="فستان زفاف ميرميد عصري (قصة سمكة)">فستان زفاف ميرميد عصري (قصة سمكة)</option>
+                                <option value="فستان خطوبة وسهرة فاخر">فستان خطوبة وسهرة فاخر</option>
+                                <option value="طرحة وإكسسوارات وتاج العروس">طرحة وإكسسوارات وتاج العروس</option>
+                                <option value="أرغب في استشارة الأتيلير لاختيار الأنسب">أرغب في استشارة الأتيلير لاختيار الأنسب</option>
+                            </select>
+                        </div>
+
+                        <!-- الموعد المفضل للزيارة -->
+                        <div class="form-group">
+                            <label for="visitTime"><i class="fas fa-clock"></i> الفترة المفضلة للزيارة</label>
+                            <select id="visitTime">
+                                <option value="الفترة الصباحية (9:00 ص - 1:00 م)">الفترة الصباحية (9:00 ص - 1:00 م)</option>
+                                <option value="الفترة المسائية (4:00 م - 8:00 م)">الفترة المسائية (4:00 م - 8:00 م)</option>
+                            </select>
+                        </div>
+
+                        <!-- أي طلبات إضافية -->
+                        <div class="form-group full-width">
+                            <label for="specialRequests"><i class="fas fa-pen-nib"></i> أي استفسارات أو تفاصيل إضافية تحبين مشاركتها؟</label>
+                            <textarea id="specialRequests" rows="3" placeholder="مثال: أحب الفساتين ذات الذيل الطويل جداً والتطريز الفضي..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-submit-wrap text-center">
+                        <button type="submit" class="btn btn-gold btn-large submit-booking-btn">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>تأكيد الحجز ومتابعة الموعد عبر واتساب</span>
+                        </button>
+                        <p class="form-guarantee"><i class="fas fa-lock"></i> خصوصيتكِ تهمنا، لا نشارك أي بيانات مطلقاً.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. آراء وتجارب العرائس (Testimonials & Social Proof) -->
+    <section class="reviews-section" id="reviews">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <div class="sub-badge">تجارب حقيقية تلامس القلب</div>
+                <h2 class="section-title">عرائس إيلا <span class="gold-gradient-text">يتحدثن عن ليلتهن</span></h2>
+                <p class="section-subtitle">فرحتكِ ورضاكِ هي سر شغفنا وغايتنا الأولى دائماً</p>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- تقييم 1 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "الفستان كان خيال وأجمل بكتير مما تصورت! التطريز التركي أسر قلوب كل الحضور، والراحة أثناء الحركة كانت لا توصف. تعامل صاحبة الأتيلير راقي جداً وقمة في الذوق!"
+                    </p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-avatar"><i class="fas fa-heart"></i></div>
+                        <div>
+                            <h4 class="reviewer-name">مريم الكبسي</h4>
+                            <span class="reviewer-role">عروس شهر أكتوبر 2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تقييم 2 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "جلسة البروفة الخاصة بالـ VIP كانت ممتعة وهادئة جداً بدون أي توتر. أخذوا كل قياساتي بدقة ورجع الفستان بالملمتر جاهز، والطرحة كانت فخمة وكأنها صممت خصيصاً لي. شكراً إيلا!"
+                    </p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-avatar"><i class="fas fa-heart"></i></div>
+                        <div>
+                            <h4 class="reviewer-name">سارة الحمادي</h4>
+                            <span class="reviewer-role">عروس شهر ديسمبر 2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تقييم 3 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "الكولكشن السعودي عندهم ملكي لدرجة تبهرك! فستان الكيب كان حديث الحفل كله. الجودة خيالية والتعامل في منتهى الاحترافية والاهتمام بأدق التفاصيل."
+                    </p>
+                    <div class="reviewer-meta">
+                        <div class="reviewer-avatar"><i class="fas fa-heart"></i></div>
+                        <div>
+                            <h4 class="reviewer-name">أفنان عبد الله</h4>
+                            <span class="reviewer-role">عروس شهر يناير 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. قسم معلومات التواصل والباركود (Contact & QR Code Section) -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="contact-box-grid">
+                <!-- تفاصيل التواصل -->
+                <div class="contact-details-side">
+                    <div class="sub-badge">نحن هنا لخدمتكِ</div>
+                    <h2 class="section-title">تواصلي مع <span class="gold-gradient-text">أتيلير إيلا</span></h2>
+                    <p class="contact-intro">
+                        يسعدنا استقبال استفساراتكِ ومساعدتكِ في كل خطوة لاختيار فستان الزفاف الأمثل لكِ. يسعدنا تواصلكِ المباشر معنا عبر القنوات التالية:
+                    </p>
+
+                    <div class="contact-methods">
+                        <!-- رقم الهاتف والاتصال -->
+                        <div class="contact-row">
+                            <div class="c-icon"><i class="fas fa-phone-volume"></i></div>
+                            <div class="c-info">
+                                <span class="c-label">رقم الهاتف المباشر:</span>
+                                <div class="c-val-actions">
+                                    <span class="c-value" dir="ltr">+967 784-888-995</span>
+                                    <a href="tel:+967784888995" class="action-pill phone-pill" title="اتصال هاتفي مباشر">
+                                        <i class="fas fa-phone"></i> اتصال فوري
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- الواتساب -->
+                        <div class="contact-row">
+                            <div class="c-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div class="c-info">
+                                <span class="c-label">محادثة واتساب الفورية:</span>
+                                <div class="c-val-actions">
+                                    <span class="c-value" dir="ltr">+967 784-888-995</span>
+                                    <a href="https://wa.me/967784888995" class="action-pill whatsapp-pill" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-whatsapp"></i> محادثة واتساب
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- أوقات العمل -->
+                        <div class="contact-row">
+                            <div class="c-icon"><i class="fas fa-clock"></i></div>
+                            <div class="c-info">
+                                <span class="c-label">أوقات وساعات العمل:</span>
+                                <span class="c-value">يومياً من 9:00 صباحاً حتى 8:00 مساءً</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- وسائل التواصل الاجتماعي -->
+                    <div class="social-channels mt-30">
+                        <h4 class="social-title">تابعي جديد تصاميمنا وجلسات التصوير:</h4>
+                        <div class="social-btns-group">
+                            <a href="https://www.instagram.com/ayah86123/" 
+                               class="social-btn instagram-btn" 
+                               target="_blank" 
+                               rel="noopener noreferrer">
+                                <i class="fab fa-instagram"></i>
+                                <span>تابعنا على إنستقرام</span>
+                            </a>
+
+                            <a href="https://www.facebook.com/profile.php?id=61579966656676" 
+                               class="social-btn facebook-btn" 
+                               target="_blank" 
+                               rel="noopener noreferrer">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>تابعنا على فيسبوك</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة الباركود QR Code والمشاركة -->
+                <div class="qr-code-side">
+                    <div class="qr-luxury-card">
+                        <div class="qr-badge">مسح سريع للبطاقة الرقمية</div>
+                        <div class="qr-frame">
+                            <img src="QRCode.png" alt="رمز الاستجابة السريعة لأتيلير إيلا" class="qr-image">
+                        </div>
+                        <h3 class="qr-title">بطاقة أتيلير إيلا الذكية</h3>
+                        <p class="qr-desc">امسحي الرمز بكاميرا هاتفكِ لحفظ بيانات الاتصال بالأيقونة مباشرة ومشاركتها مع صديقاتكِ وعائلتكِ.</p>
+                        
+                        <div class="qr-actions">
+                            <a href="QRCode.png" download="Atelier-Ella-QRCode.png" class="btn btn-sm btn-outline">
+                                <i class="fas fa-download"></i> حفظ الباركود
+                            </a>
+                            <button class="btn btn-sm btn-gold" id="shareWebsiteBtn">
+                                <i class="fas fa-share-nodes"></i> مشاركة الموقع
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الموقع الملكي (Royal Footer) -->
+    <footer class="royal-footer">
+        <div class="footer-top">
+            <div class="section-container">
+                <div class="footer-grid">
+                    <!-- نبذة عن الأتيلير -->
+                    <div class="footer-col brand-col">
+                        <div class="footer-logo-wrap">
+                            <img src="assets/logo.png" alt="شعار أتيلير إيلا" class="footer-logo">
+                            <div>
+                                <span class="footer-brand-title">ATELIER ELLA</span>
+                                <span class="footer-brand-sub">أتيلير إيلا لفساتين الزفاف</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">
+                            وجهتكِ الفاخرة لفساتين الزفاف والسهرة المستوردة من تركيا والمملكة العربية السعودية. نصنع إطلالتكِ الملكية لتكوني نجمة يومك الكبير.
+                        </p>
+                    </div>
+
+                    <!-- روابط سريعة -->
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">روابط سريعة</h4>
+                        <ul class="footer-links">
+                            <li><a href="#hero"><i class="fas fa-angle-left"></i> الرئيسية</a></li>
+                            <li><a href="#collections"><i class="fas fa-angle-left"></i> التشكيلات الملكية</a></li>
+                            <li><a href="#features"><i class="fas fa-angle-left"></i> مميزات الأتيلير</a></li>
+                            <li><a href="#journey"><i class="fas fa-angle-left"></i> رحلة العروس</a></li>
+                            <li><a href="#booking"><i class="fas fa-angle-left"></i> حجز بروفة VIP</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- التشكيلات -->
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">أقسام الفساتين</h4>
+                        <ul class="footer-links">
+                            <li><a href="#collections"><i class="fas fa-angle-left"></i> فساتين زفاف ملكية</a></li>
+                            <li><a href="#collections"><i class="fas fa-angle-left"></i> كوتور وتطريز يدوي 3D</a></li>
+                            <li><a href="#collections"><i class="fas fa-angle-left"></i> معروضات الأتيلير الحية</a></li>
+                            <li><a href="#collections"><i class="fas fa-angle-left"></i> مجوهرات وإكسسوارات العروس</a></li>
+                            <li><a href="#booking"><i class="fas fa-angle-left"></i> تعديل وقياسات VIP</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- التواصل المباشر -->
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">تواصل مباشر</h4>
+                        <p class="footer-contact-line"><i class="fas fa-phone-alt"></i> <span dir="ltr">+967 784-888-995</span></p>
+                        <p class="footer-contact-line"><i class="fab fa-whatsapp"></i> <span dir="ltr">+967 784-888-995</span></p>
+                        <p class="footer-contact-line"><i class="fas fa-clock"></i> يومياً 9:00 ص - 8:00 م</p>
+                        
+                        <div class="footer-socials">
+                            <a href="https://www.instagram.com/ayah86123/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.facebook.com/profile.php?id=61579966656676" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://wa.me/967784888995" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <div class="footer">
-            <p class="copyright">جميع الحقوق محفوظة © 2025 أتيلير إيلا - Atelier Ella</p>
+        <div class="footer-bottom">
+            <div class="section-container text-center">
+                <p class="copyright">
+                    جميع الحقوق محفوظة © 2026 <strong>أتيلير إيلا - Atelier Ella</strong> | صُنع بحب وفخامة لكل عروس
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- النافذة المنبثقة لتفاصيل الفستان (Dress Details Lightbox Modal) -->
+    <div class="dress-modal" id="dressModal" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-card">
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="إغلاق">&times;</button>
+            <div class="modal-body">
+                <div class="modal-img-wrap">
+                    <img src="" alt="" id="modalImg">
+                    <div class="modal-gallery-thumbs" id="modalGalleryThumbs"></div>
+                </div>
+                <div class="modal-details">
+                    <span class="modal-origin" id="modalOrigin"></span>
+                    <h3 class="modal-title" id="modalTitle"></h3>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    
+                    <div class="modal-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">نوع القماش:</span>
+                            <span class="spec-value" id="modalFabric">تول إيطالي ودانتيل فرنسي</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">التطريز:</span>
+                            <span class="spec-value" id="modalEmbroidery">كريستال يدوي ولؤلؤ فاخر</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">التعديل:</span>
+                            <span class="spec-value">متاح تعديل القياسات مجاناً</span>
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <a href="#" id="modalWhatsAppBtn" class="btn btn-gold btn-large" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>استفسار وحجز بروفة لهذا الفستان</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
-    <script src="assets/js/scripts.min.js" defer></script>
+    <!-- الزر العائم الذكي للواتساب والاتصال السريع (Floating Mobile VIP Bar) -->
+    <div class="floating-contact-bar">
+        <a href="tel:+967784888995" class="floating-btn phone-float" title="اتصال مباشر">
+            <i class="fas fa-phone"></i>
+            <span class="float-tooltip">اتصال مباشر</span>
+        </a>
+        <a href="https://wa.me/967784888995?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D8%B1%20%D8%A5%D9%8A%D9%84%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%A8%D8%B1%D9%88%D9%81%D8%A9%20VIP" 
+           class="floating-btn whatsapp-float" 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           title="واتساب مباشر">
+            <i class="fab fa-whatsapp"></i>
+            <span class="float-pulse"></span>
+            <span class="float-tooltip">احجزي عبر واتساب</span>
+        </a>
+    </div>
+
+    <!-- كود الجافاسكربت -->
+    <script src="assets/js/scripts.js" defer></script>
 </body>
 </html>
